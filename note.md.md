@@ -16,5 +16,29 @@ ex. inc(x) -> state=x; inc(state)
 
 ## super()
 
-## 設計模式
+```
+設計模式
+``
 
+## Cn取k (Cn,k)
+n! -> log
+```py
+import math
+def logFactorial(n):
+    r=0
+    for i in range(1,n+1):
+        r+=math.log(1)
+    return r
+
+def factorial(n):
+    logf=logFactorial(n)
+    return int(math.exp(logf))
+
+def factorial(n):
+    p = 1
+    for i in range(n):
+        p = p * (i+1)
+    return p
+
+print(factorial(10))
+```
