@@ -18,7 +18,7 @@ ex. inc(x) -> state=x; inc(state)
 
 ```
 設計模式
-``
+```
 
 ## Cn取k (Cn,k)
 n! -> log
